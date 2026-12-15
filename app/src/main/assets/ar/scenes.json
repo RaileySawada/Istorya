@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "landmarkId": "paoay_church",
+      "illustrative": true,
+      "parts": [
+        {
+          "id": "paoay_ground",
+          "title": "Landscaped church grounds",
+          "highlightIndex": null,
+          "asset": "ar_paoay_ground",
+          "position": [
+            0.5,
+            0.5216051
+          ],
+          "size": [
+            0.78,
+            0.5229545
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.12,
+          "explodeOffset": [
+            0,
+            0.12
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "paoay_facade",
+          "title": "Church facade",
+          "highlightIndex": null,
+          "asset": "ar_paoay_facade",
+          "position": [
+            0.6373864,
+            0.4689773
+          ],
+          "size": [
+            0.5052273,
+            0.4974716
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.42,
+          "explodeOffset": [
+            0.035,
+            -0.08
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "paoay_bell_tower",
+          "title": "Detached bell tower",
+          "highlightIndex": 1,
+          "asset": "ar_paoay_bell_tower",
+          "position": [
+            0.2216264,
+            0.4656534
+          ],
+          "size": [
+            0.2232528,
+            0.5074432
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.5,
+          "explodeOffset": [
+            -0.1,
+            -0.045
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "paoay_buttress",
+          "title": "Visible coral-stone buttress",
+          "highlightIndex": 0,
+          "asset": "ar_paoay_buttress",
+          "position": [
+            0.377571,
+            0.6282457
+          ],
+          "size": [
+            0.1030398,
+            0.1756108
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.7,
+          "explodeOffset": [
+            -0.02,
+            0.105
+          ],
+          "animation": "none",
+          "depthMap": null
+        }
+      ]
+    },
+    {
+      "landmarkId": "cape_bojeador",
+      "illustrative": true,
+      "parts": [
+        {
+          "id": "bojeador_ground",
+          "title": "Coastal hill and grounds",
+          "highlightIndex": null,
+          "asset": "ar_bojeador_ground",
+          "position": [
+            0.4972301,
+            0.5055398
+          ],
+          "size": [
+            0.7744602,
+            0.5739205
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.12,
+          "explodeOffset": [
+            0,
+            0.105
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bojeador_west_wing",
+          "title": "Visible left keeper-building wing",
+          "highlightIndex": null,
+          "asset": "ar_bojeador_west_wing",
+          "position": [
+            0.354304,
+            0.6520667
+          ],
+          "size": [
+            0.1551136,
+            0.1645313
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.29,
+          "explodeOffset": [
+            -0.13,
+            0.04
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bojeador_base",
+          "title": "Visible right keeper-building wing",
+          "highlightIndex": null,
+          "asset": "ar_bojeador_base",
+          "position": [
+            0.5878054,
+            0.6393252
+          ],
+          "size": [
+            0.3118892,
+            0.1855824
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.3,
+          "explodeOffset": [
+            0.12,
+            0.05
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bojeador_tower",
+          "title": "Brick lighthouse tower",
+          "highlightIndex": 0,
+          "asset": "ar_bojeador_tower",
+          "position": [
+            0.3897585,
+            0.5595526
+          ],
+          "size": [
+            0.1595455,
+            0.341804
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.48,
+          "explodeOffset": [
+            -0.055,
+            -0.015
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bojeador_lantern",
+          "title": "Lantern pavilion",
+          "highlightIndex": 1,
+          "asset": "ar_bojeador_lantern",
+          "position": [
+            0.3900355,
+            0.305
+          ],
+          "size": [
+            0.1612074,
+            0.195
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.7,
+          "explodeOffset": [
+            0.13,
+            -0.08
+          ],
+          "animation": "none",
+          "depthMap": null
+        }
+      ]
+    },
+    {
+      "landmarkId": "bangui_windmills",
+      "illustrative": true,
+      "parts": [
+        {
+          "id": "bangui_coast",
+          "title": "Coastline and distant wind turbines",
+          "highlightIndex": null,
+          "asset": "ar_bangui_coast",
+          "position": [
+            0.5,
+            0.5083097
+          ],
+          "size": [
+            0.78,
+            0.5683807
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.12,
+          "explodeOffset": [
+            0,
+            0.1
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bangui_tower",
+          "title": "Foreground turbine tower",
+          "highlightIndex": 0,
+          "asset": "ar_bangui_tower",
+          "position": [
+            0.2219034,
+            0.4800568
+          ],
+          "size": [
+            0.074233,
+            0.2215909
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.35,
+          "explodeOffset": [
+            -0.045,
+            0.065
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bangui_hub",
+          "title": "Nacelle and rotor hub",
+          "highlightIndex": 1,
+          "asset": "ar_bangui_hub",
+          "position": [
+            0.2158097,
+            0.3631676
+          ],
+          "size": [
+            0.0542898,
+            0.0210511
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.8,
+          "explodeOffset": [
+            0.14,
+            -0.04
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "bangui_blades",
+          "title": "Foreground rotor blades",
+          "highlightIndex": 1,
+          "asset": "ar_bangui_blades",
+          "position": [
+            0.2335369,
+            0.3626136
+          ],
+          "size": [
+            0.1684091,
+            0.1789347
+          ],
+          "pivot": [
+            0.5263158,
+            0.6037152
+          ],
+          "depth": 0.65,
+          "explodeOffset": [
+            -0.045,
+            -0.115
+          ],
+          "animation": "rotate",
+          "depthMap": null
+        }
+      ]
+    },
+    {
+      "landmarkId": "malacanang_north",
+      "illustrative": true,
+      "parts": [
+        {
+          "id": "malacanang_facade",
+          "title": "Timber upper storey and capiz windows",
+          "highlightIndex": 0,
+          "asset": "ar_malacanang_facade",
+          "position": [
+            0.4984216,
+            0.4830891
+          ],
+          "size": [
+            0.723788,
+            0.1217587
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.32,
+          "explodeOffset": [
+            0,
+            -0.015
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "malacanang_roof",
+          "title": "Roof structure",
+          "highlightIndex": null,
+          "asset": "ar_malacanang_roof",
+          "position": [
+            0.5006764,
+            0.4158963
+          ],
+          "size": [
+            0.7977452,
+            0.1208568
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.5,
+          "explodeOffset": [
+            0,
+            -0.19
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "malacanang_veranda",
+          "title": "Ground-floor arcade, stairs and garden",
+          "highlightIndex": null,
+          "asset": "ar_malacanang_veranda",
+          "position": [
+            0.5036077,
+            0.5928974
+          ],
+          "size": [
+            0.7765502,
+            0.1519729
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.76,
+          "explodeOffset": [
+            0,
+            0.17
+          ],
+          "animation": "none",
+          "depthMap": null
+        }
+      ]
+    },
+    {
+      "landmarkId": "la_paz_dunes",
+      "illustrative": true,
+      "parts": [
+        {
+          "id": "dunes_background",
+          "title": "Coastal terrain",
+          "highlightIndex": 1,
+          "asset": "ar_dunes_background",
+          "position": [
+            0.5,
+            0.4271224
+          ],
+          "size": [
+            0.83,
+            0.1507648
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.15,
+          "explodeOffset": [
+            0,
+            -0.15
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "dunes_middle",
+          "title": "Middle dune",
+          "highlightIndex": 0,
+          "asset": "ar_dunes_middle",
+          "position": [
+            0.5,
+            0.5096463
+          ],
+          "size": [
+            0.83,
+            0.1539388
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.45,
+          "explodeOffset": [
+            -0.035,
+            -0.005
+          ],
+          "animation": "none",
+          "depthMap": null
+        },
+        {
+          "id": "dunes_foreground",
+          "title": "Foreground dune crests",
+          "highlightIndex": 0,
+          "asset": "ar_dunes_foreground",
+          "position": [
+            0.5,
+            0.5905832
+          ],
+          "size": [
+            0.83,
+            0.1634608
+          ],
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "depth": 0.8,
+          "explodeOffset": [
+            0.015,
+            0.16
+          ],
+          "animation": "none",
+          "depthMap": "ar_dunes_depth"
+        }
+      ]
+    }
+  ]
+}

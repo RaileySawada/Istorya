@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "attributions": [
+    {
+      "title": "paoay_church reference-based generated 2.5D scene",
+      "author": "RDP",
+      "sourcePage": null,
+      "downloadUrl": null,
+      "licenseName": "AI-generated artwork based on reference card; underlying reference rights remain with their respective holders",
+      "licenseUrl": null,
+      "derivedAssets": [
+        "ar_paoay_ground",
+        "ar_paoay_facade",
+        "ar_paoay_bell_tower",
+        "ar_paoay_buttress"
+      ],
+      "modifications": "Generated realistic cutout from supplied Heritage Card; visible portions separated into alpha-masked layers. No hidden architectural surfaces reconstructed. A detached vegetation fragment was reassigned to the adjacent buttress layer.",
+      "additionalRequirements": "Illustrative, not a measured or certified reconstruction. Confirm permission to use reference artwork before distribution.",
+      "referenceContext": "https://github.com/MarkSenpai20/istorya-vibe-coded-rush/blob/main/app/src/main/java/com/example/data/HeritageCatalog.kt",
+      "referencePages": [
+        "https://whc.unesco.org/document/140018",
+        "https://www.unesco.gov.ph/world-heritage-sites/",
+        "https://memory.nhcp.gov.ph/wp-content/uploads/2023/04/NHCP-Annual-Report-2020.pdf",
+        "https://commons.wikimedia.org/wiki/Category:Paoay_Church"
+      ]
+    },
+    {
+      "title": "cape_bojeador reference-based generated 2.5D scene",
+      "author": "OpenAI ChatGPT image generation; component masks and scene metadata prepared for ISTORYA",
+      "sourcePage": null,
+      "downloadUrl": null,
+      "licenseName": "AI-generated artwork based on reference card; underlying reference rights remain with their respective holders",
+      "licenseUrl": null,
+      "derivedAssets": [
+        "ar_bojeador_ground",
+        "ar_bojeador_base",
+        "ar_bojeador_tower",
+        "ar_bojeador_lantern",
+        "ar_bojeador_west_wing"
+      ],
+      "modifications": "Generated realistic cutout from supplied Heritage Card; visible portions separated into alpha-masked layers. No hidden architectural surfaces reconstructed. Keeper-building visible wings separated; exposed compound ground is filled with an illustrative texture sampled from the existing generated scene. No hidden structure is certified.",
+      "additionalRequirements": "Illustrative, not a measured or certified reconstruction. Confirm permission to use reference artwork before distribution.",
+      "referenceContext": "https://github.com/MarkSenpai20/istorya-vibe-coded-rush/blob/main/app/src/main/java/com/example/data/HeritageCatalog.kt",
+      "referencePages": [
+        "https://www.nationalmuseum.gov.ph/2023/03/09/cape-bojeador-lighthouse/",
+        "https://heritage.iala.int/lighthouses/cape-bojeador-lighthouse/",
+        "https://www.ticcihphilippines.org/2020/11/cape-bojeador-lighthouse.html"
+      ]
+    },
+    {
+      "title": "bangui_windmills reference-based generated 2.5D scene",
+      "author": "OpenAI ChatGPT image generation; component masks and scene metadata prepared for ISTORYA",
+      "sourcePage": null,
+      "downloadUrl": null,
+      "licenseName": "AI-generated artwork based on reference card; underlying reference rights remain with their respective holders",
+      "licenseUrl": null,
+      "derivedAssets": [
+        "ar_bangui_coast",
+        "ar_bangui_tower",
+        "ar_bangui_hub",
+        "ar_bangui_blades"
+      ],
+      "modifications": "Generated realistic cutout from supplied Heritage Card; visible portions separated into alpha-masked layers. No hidden architectural surfaces reconstructed. Foreground rotor and tower separated; background behind foreground tower is approximated by inpainting; distant turbines remain in the landscape layer.",
+      "additionalRequirements": "Illustrative, not a measured or certified reconstruction. Confirm permission to use reference artwork before distribution.",
+      "referenceContext": "https://github.com/MarkSenpai20/istorya-vibe-coded-rush/blob/main/app/src/main/java/com/example/data/HeritageCatalog.kt",
+      "referencePages": [
+        "https://www.acenrenewables.com/project/north-wind-power/",
+        "https://www.egnret.ewg.apec.org/Upload/202505121740719a85cb1.pdf"
+      ]
+    },
+    {
+      "title": "malacanang_north realistic reference-informed generated 2.5D scene",
+      "author": "OpenAI ChatGPT image generation and component masks",
+      "sourcePage": null,
+      "downloadUrl": null,
+      "licenseName": "AI-generated illustrative artwork; web photographs consulted as reference, not downloaded or directly copied",
+      "licenseUrl": null,
+      "derivedAssets": [
+        "ar_malacanang_facade",
+        "ar_malacanang_roof",
+        "ar_malacanang_veranda"
+      ],
+      "modifications": "Realistic generated cutout partitioned into roof, visible timber upper storey, and lower arcade/garden. No measured architectural reconstruction.",
+      "additionalRequirements": "Illustrative; verify heritage fidelity before public distribution. Card not supplied. Web photographs are reference links only.",
+      "referenceContext": "https://github.com/MarkSenpai20/istorya-vibe-coded-rush/blob/main/app/src/main/java/com/example/data/HeritageCatalog.kt",
+      "referencePages": [
+        "https://commons.wikimedia.org/wiki/File:Malaca%C3%B1ang_of_the_North_-_Paoay.jpg",
+        "https://commons.wikimedia.org/wiki/Category:Malaca%C3%B1ang_of_the_North",
+        "https://travelreflectionblog.wordpress.com/walking-through-the-palaces-of-the-philippines/"
+      ]
+    },
+    {
+      "title": "la_paz_dunes realistic reference-informed generated 2.5D scene",
+      "author": "OpenAI ChatGPT image generation and component masks",
+      "sourcePage": null,
+      "downloadUrl": null,
+      "licenseName": "AI-generated illustrative artwork; web photographs consulted as reference, not downloaded or directly copied",
+      "licenseUrl": null,
+      "derivedAssets": [
+        "ar_dunes_background",
+        "ar_dunes_middle",
+        "ar_dunes_foreground",
+        "ar_dunes_depth"
+      ],
+      "modifications": "Clean terrain crop from generated illustration, separated into three visible depth layers. Foreground depth map is procedural and not surveyed. No generated card text or QR included.",
+      "additionalRequirements": "Illustrative; verify heritage fidelity before public distribution. Card not supplied. Web photographs are reference links only.",
+      "referenceContext": "https://github.com/MarkSenpai20/istorya-vibe-coded-rush/blob/main/app/src/main/java/com/example/data/HeritageCatalog.kt",
+      "referencePages": [
+        "https://commons.wikimedia.org/wiki/File:La_Paz_Sand_Dunes_Scenery.jpg",
+        "https://commons.wikimedia.org/wiki/File:Laoag_Sand_Dunes_WPS_wide_(La_Paz,_Laoag,_Ilocos_Norte;_11-17-2022).jpg",
+        "https://commons.wikimedia.org/wiki/Category:La_Paz_Sand_Dunes"
+      ]
+    },
+    {
+      "title": "Synthetic 2.5D viewpoint previews and scene projection",
+      "author": "OpenAI ChatGPT",
+      "sourcePage": null,
+      "downloadUrl": null,
+      "licenseName": "Derived from included artwork; underlying artwork rights and limitations remain applicable",
+      "licenseUrl": null,
+      "derivedAssets": [],
+      "modifications": "Projection presets, assembled and exploded previews, normalized quad fixtures, and illustrative relative depth previews. No independent multi-angle photographs or measured side geometry.",
+      "additionalRequirements": "Keep illustrative label; do not present projected angles as surveyed or photographed views."
+    }
+  ]
+}

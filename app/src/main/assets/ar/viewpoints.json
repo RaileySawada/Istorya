@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "kind": "synthetic_layered_2_5d_projection",
+  "coordinateSystem": {
+    "scene": "square normalized; x right, y down; part.position places pivot",
+    "depth": "0 far, 1 near; z positive toward viewer",
+    "angle": "degrees; negative yaw shows simulated left perspective; positive yaw shows simulated right perspective"
+  },
+  "projection": {
+    "model": "reference_compensated_perspective",
+    "focalLength": 2.2,
+    "depthScale": 0.3,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "nearDenominator": 0.55,
+    "yawRange": [
+      -30,
+      30
+    ],
+    "pitchRange": [
+      -15,
+      15
+    ],
+    "zoomRange": [
+      0.8,
+      2.5
+    ]
+  },
+  "assemblyDepthOverrides": {
+    "paoay_facade": 0.42,
+    "paoay_buttress": 0.42,
+    "bojeador_west_wing": 0.48,
+    "bojeador_base": 0.48,
+    "bojeador_tower": 0.48,
+    "bojeador_lantern": 0.48,
+    "bangui_tower": 0.35,
+    "bangui_hub": 0.35,
+    "bangui_blades": 0.35,
+    "malacanang_facade": 0.32,
+    "malacanang_roof": 0.32,
+    "malacanang_veranda": 0.32,
+    "dunes_background": 0.45,
+    "dunes_middle": 0.45,
+    "dunes_foreground": 0.45
+  },
+  "presets": [
+    {
+      "id": "left",
+      "label": "Left",
+      "yaw": -30,
+      "pitch": 0,
+      "zoom": 1
+    },
+    {
+      "id": "front",
+      "label": "Front",
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 1
+    },
+    {
+      "id": "right",
+      "label": "Right",
+      "yaw": 30,
+      "pitch": 0,
+      "zoom": 1
+    }
+  ],
+  "modes": [
+    {
+      "id": "assembled",
+      "explodeProgress": 0
+    },
+    {
+      "id": "exploded",
+      "explodeProgress": 1
+    }
+  ],
+  "transitionMs": {
+    "view": 350,
+    "explode": 450,
+    "reset": 300
+  },
+  "previewNotes": "All angle variants are projected from existing single-view component artwork. They are not independently photographed views, new side textures, or measured geometry. Preview rotor is frozen at zero degrees. Runtime motion is separate. Dune depth texture is available for runtime mesh rendering; angle previews use rigid component planes.",
+  "validationFile": "artwork/ar/view_projection_fixtures.json"
+}
